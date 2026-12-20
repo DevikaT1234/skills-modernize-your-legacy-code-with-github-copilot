@@ -2,6 +2,21 @@
 
 The console menu dispatches balance, credit, and debit requests to `Operations`. `DataProgram` keeps the account balance in working storage for the duration of the program.
 
+## COBOL Source Files
+
+### data.cob
+
+This file manages the account balance data. It stores the current account balance in working storage and provides the data used by the accounting operations.
+
+### main.cob
+
+This file contains the main program and controls the application's menu. It displays the available options, accepts the user's choice, and dispatches requests to the appropriate operations. It also handles invalid choices and exits the application when requested.
+
+### operations.cob
+
+This file contains the account operations. It handles balance enquiries, credits, and debits. It retrieves and updates the account balance and checks whether sufficient funds are available before processing a debit.
+
+
 ```mermaid
 sequenceDiagram
     actor User
