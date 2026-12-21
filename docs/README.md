@@ -16,6 +16,10 @@ This file contains the main program and controls the application's menu. It disp
 
 This file contains the account operations. It handles balance enquiries, credits, and debits. It retrieves and updates the account balance and checks whether sufficient funds are available before processing a debit.
 
+## Node.js Application
+
+The migrated console application is in `src/accounting/index.js`. Run it from that directory with `npm start`, or launch it with the **Run Accounting Application** VS Code configuration. It keeps the initial `1000.00` balance in memory for the process, supports the same menu operations, and resets the balance when restarted. Amounts use two-decimal cent arithmetic and are limited to the COBOL field's maximum value.
+
 
 ```mermaid
 sequenceDiagram
